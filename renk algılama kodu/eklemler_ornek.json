@@ -1,0 +1,22 @@
+{
+  "olcek": 1.0,
+  "parcalar": {
+    "kol": {"ust": null},
+    "avuc": {"ust": "kol", "pim": [0.0, 0.0, 0.0], "eksen": [0.0, 1.0, 0.0], "maks": 90, "komut": 5},
+    "bas_1": {"ust": "avuc", "pim": [-40.0, 30.0, -4.0], "eksen": [-0.646, -0.504, -0.574], "maks": 35, "komut": 0},
+    "bas_2": {"ust": "bas_1", "pim": [-62.2, 58.4, -4.0], "eksen": [-0.646, -0.504, -0.574], "maks": 40, "komut": 0},
+    "bas_3": {"ust": "bas_2", "pim": [-79.4, 80.4, -4.0], "eksen": [-0.646, -0.504, -0.574], "maks": 60, "komut": 0},
+    "isaret_1": {"ust": "avuc", "pim": [-30.0, 98.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 80, "komut": 1},
+    "isaret_2": {"ust": "isaret_1", "pim": [-30.0, 140.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 95, "komut": 1},
+    "isaret_3": {"ust": "isaret_2", "pim": [-30.0, 166.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 65, "komut": 1},
+    "orta_1": {"ust": "avuc", "pim": [-10.0, 100.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 80, "komut": 2},
+    "orta_2": {"ust": "orta_1", "pim": [-10.0, 146.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 95, "komut": 2},
+    "orta_3": {"ust": "orta_2", "pim": [-10.0, 175.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 65, "komut": 2},
+    "yuzuk_1": {"ust": "avuc", "pim": [10.0, 98.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 80, "komut": 3},
+    "yuzuk_2": {"ust": "yuzuk_1", "pim": [10.0, 141.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 95, "komut": 3},
+    "yuzuk_3": {"ust": "yuzuk_2", "pim": [10.0, 168.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 65, "komut": 3},
+    "serce_1": {"ust": "avuc", "pim": [30.0, 92.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 80, "komut": 4},
+    "serce_2": {"ust": "serce_1", "pim": [30.0, 126.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 95, "komut": 4},
+    "serce_3": {"ust": "serce_2", "pim": [30.0, 148.0, 0.0], "eksen": [-1.0, 0.0, 0.0], "maks": 65, "komut": 4}
+  }
+}
